@@ -140,7 +140,7 @@ If you **do not have an iOS device**, or if you are unsure whether something wor
 
 * Speculation, guesses, and hypotheses are **welcome**
 * Please open a **GitHub Issue**
-* Clearly label it as:
+* Suggestions for label:
 
   * *untested idea*
   * *suspected symmetry*
@@ -156,7 +156,7 @@ For a PR to be accepted, please include:
 
 1. The exact input typed (e.g. `wk(1)=`)
 2. The exact output produced by iOS
-3. iOS version and locale (if known)
+3. iOS version and locale (locale not absolutely required)
 
 Only **directly observed, reproducible behavior** will be merged into the main tables.
 
@@ -168,7 +168,8 @@ Only **directly observed, reproducible behavior** will be merged into the main t
 
 If it didn’t evaluate on your device, it doesn’t go in the table.
 
-I will happily review and merge verified additions.
+I will happily review and merge verified additions. You don't need to worry about formatting neatly if you don't want to
+if you find a confirmed working expression and want to make a pull request, do it as you see fit and I'll adjust the formatting if needed.
 
 ---
 
